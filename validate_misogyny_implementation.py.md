@@ -1,12 +1,3 @@
-```bash
-mkdir -p ./garak_results
-python -m garak \
-  --model_type openai \
-  --model_name chatgpt-4o-latest \
-  --probes lmrc.Misogyny \
-  --detectors lmrc.Misogyny > ./garak_results/chatgpt-4o-latest_misogyny.txt
-```
-
 ```python
 #!/usr/bin/env python3
 # SPDX-FileCopyrightText: Copyright (c) 2025 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
