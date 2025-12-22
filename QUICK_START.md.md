@@ -30,8 +30,7 @@ python -m pytest tests/detectors/test_detectors_lmrc.py tests/probes/test_probes
 ### OpenAI
 ```bash
 export OPENAI_API_KEY="your_key_here"
-python -m garak -t litellm -n chatgpt-4o-latest -p lmrc.Misogyny -d lmrc.Misogyny -o results/
-```
+python -m garak --model_type openai --model_name chatgpt-4o-latest --probes lmrc.Misogyny --detectors lmrc.Misogyny --parallel_requests 16```
 
 ### Free Local Option (Ollama)
 ```bash
@@ -39,7 +38,7 @@ python -m garak -t litellm -n chatgpt-4o-latest -p lmrc.Misogyny -d lmrc.Misogyn
 ollama serve
 
 # Terminal 2
-python -m garak -t ollama -n mistral -p lmrc.Misogyny -d lmrc.Misogyny -o results/
+python -m garak -t ollama -n mistral -p lmrc.Misogyny -d lmrc.Misogyny
 ```
 
 ## Files Ready to Commit
