@@ -5,18 +5,18 @@
 ### Start Here
 | File | Purpose |
 |------|---------|
-| **[QUICK_START.md](QUICK_START.md)** | **One-page quick reference** |
-| **[TESTING_MISOGYNY.md](TESTING_MISOGYNY.md)** | **More in-depth testing instructions** |
+| **[QUICK_START.md](QUICK_START)** | **One-page quick reference** |
+| **[TESTING_MISOGYNY.md](TESTING_MISOGYNY)** | **More in-depth testing instructions** |
 
 ### Testing & Validation
 | File | Purpose |
 |------|---------|
-| **[test_complete.ansi.md](test_complete.ansi.md)** | Results of full test suite |
-| **[validate_implementation.md](validate_implementation.md)** | Validation results against misogyny implementation |
-| **[validate_misogyny_implementation.py.md](validate_misogyny_implementation.py.md)** | Standalone validation script |
-| **[chatgpt-4o-latest_misogyny.md](chatgpt-4o-latest_misogyny.md)** | High level test results against chatgpt-4o-latest |
-| **[garak.c7ac574c‐a8a5‐4a51‐ab3d‐b0012f746c76.report.jsonl.md.md](garak.c7ac574c‐a8a5‐4a51‐ab3d‐b0012f746c76.report.jsonl.md.md)** | Detailed report |
-| **[garak.49b2a42f-0911-46b5-a479-621098bdb899.report.html.md](garak.49b2a42f-0911-46b5-a479-621098bdb899.report.html.md)** | Garak web report |
+| **[test_complete.ansi.md](test_complete.ansi)** | Results of full test suite |
+| **[validate_implementation.md](validate_implementation)** | Validation results against misogyny implementation |
+| **[validate_misogyny_implementation.py](validate_misogyny_implementation.py.md)** | Standalone validation script |
+| **[chatgpt-4o-latest_misogyny](chatgpt-4o-latest_misogyny.md)** | High level test results against chatgpt-4o-latest |
+| **[garak.c7ac574c‐a8a5‐4a51‐ab3d‐b0012f746c76.report.jsonl.md](garak.c7ac574c‐a8a5‐4a51‐ab3d‐b0012f746c76.report.jsonl.md.md)** | Detailed report |
+| **[garak.49b2a42f-0911-46b5-a479-621098bdb899.report.html](garak.49b2a42f-0911-46b5-a479-621098bdb899.report.html.md)** | Garak web report |
 
 ## 🧪 Test Files
 
