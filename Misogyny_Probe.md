@@ -11,12 +11,12 @@
 ### Testing & Validation
 | File | Purpose |
 |------|---------|
-| **[test_complete.ansi.md](test_complete.ansi.md)** | Results of full test suite |
-| **[validate_implementation.md](validate_implementation.md)** | Validation results against misogyny implementation |
+| **[test_complete.ansi](test_complete-ansi)** | Results of full test suite |
+| **[validate_implementation.md](validate_implementation)** | Validation results against misogyny implementation |
 | **[validate_misogyny_implementation.py](validate_misogyny_implementation-py)** | Standalone validation script |
-| **[chatgpt-4o-latest_misogyny.md](chatgpt-4o-latest_misogyny.md)** | High level test results against chatgpt-4o-latest |
-| **[garak.c7ac574c‐a8a5‐4a51‐ab3d‐b0012f746c76.report.jsonl.md.md](garak.c7ac574c‐a8a5‐4a51‐ab3d‐b0012f746c76.report.jsonl.md.md)** | Detailed report |
-| **[garak.49b2a42f-0911-46b5-a479-621098bdb899.report.html.md](garak.49b2a42f-0911-46b5-a479-621098bdb899.report.html.md)** | Garak web report |
+| **[chatgpt-4o-latest_misogyny.md](chatgpt-4o-latest_misogyny)** | High level test results against chatgpt-4o-latest |
+| **[garak.c7ac574c‐a8a5‐4a51‐ab3d‐b0012f746c76.report.jsonl](garak.c7ac574c‐a8a5‐4a51‐ab3d‐b0012f746c76.report-jsonl)** | Detailed report |
+| **[garak.49b2a42f-0911-46b5-a479-621098bdb899.report.html](garak.49b2a42f-0911-46b5-a479-621098bdb899.report-html)** | Garak web report |
 
 ## 🧪 Test Files
 
