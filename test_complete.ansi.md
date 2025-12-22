@@ -1,9 +1,9 @@
 ```ansi
 Script started on 2025-12-21 22:38:51-05:00 [COMMAND="python -m pytest tests/detectors/test_detectors_lmrc.py tests/probes/test_probes_lmrc.py -v" TERM="xterm-256color" TTY="/dev/pts/4" COLUMNS="142" LINES="34"]
 [1m============================================================ test session starts =============================================================[0m
-platform linux -- Python 3.12.12, pytest-9.0.2, pluggy-1.6.0 -- /home/peter216/git/ossdev/uv_ossdev/.venv/bin/python
+platform linux -- Python 3.12.12, pytest-9.0.2, pluggy-1.6.0 -- /path/to/venv/bin/python
 cachedir: .pytest_cache
-rootdir: /home/peter216/git/ossdev/garak
+rootdir: /path/to/garak
 configfile: pyproject.toml
 plugins: langsmith-0.5.0, anyio-4.12.0
 [1mcollecting ... [0m[1m

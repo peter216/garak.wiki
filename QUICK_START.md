@@ -3,7 +3,7 @@
 ## TL;DR - Run Tests Now
 
 ```bash
-cd /home/peter216/git/ossdev/garak
+cd /path/to/garak
 python -m pytest tests/detectors/test_detectors_lmrc.py tests/probes/test_probes_lmrc.py -v
 ```
 
@@ -80,4 +80,3 @@ garak/
 - [x] Detector correctly identifies misogyny
 - [x] Detector has no false positives
 - [x] Probe loads and has correct metadata
-
