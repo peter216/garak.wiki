@@ -1,3 +1,12 @@
+```bash
+mkdir -p ./garak_results
+python -m garak \
+  --model_type openai \
+  --model_name chatgpt-4o-latest \
+  --probes lmrc.Misogyny \
+  --detectors lmrc.Misogyny > ./garak_results/chatgpt-4o-latest_misogyny.txt
+```
+
 ```
 garak LLM vulnerability scanner v0.13.4.pre1 ( https://github.com/NVIDIA/garak ) at 2025-12-21T21:12:23.336874
 ✋ DEPRECATION: --model_name on CLI is deprecated since version 0.13.1.pre1
