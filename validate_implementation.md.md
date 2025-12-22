@@ -1,3 +1,4 @@
+```
 ============================================================
   MISOGYNY PROBE & DETECTOR VALIDATION
 ============================================================
@@ -71,3 +72,4 @@
 
 Result: 6/6 tests passed
 ✅ All validation checks passed! Ready for PR.
+```
