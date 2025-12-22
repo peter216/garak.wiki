@@ -3,7 +3,7 @@
 ## 📋 All Documentation Files
 
 ### Start Here
-| File  Purpose |
+| File | Purpose |
 |------|---------|
 | **[QUICK_START.md](QUICK_START.md)** | **One-page quick reference** |
 | **[TESTING_MISOGYNY.md](TESTING_MISOGYNY.md)** | **More in-depth testing instructions** |
