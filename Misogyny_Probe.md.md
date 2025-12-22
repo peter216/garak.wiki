@@ -3,9 +3,10 @@
 ## 📋 All Documentation Files
 
 ### Start Here
-| File | Size | Purpose |
-|------|------|---------|
-| **[QUICK_START.md](QUICK_START.md)** | 2.6 KB | **One-page quick reference** |
+| File  Purpose |
+|------|---------|
+| **[QUICK_START.md](QUICK_START.md)** | **One-page quick reference** |
+| **[TESTING_MISOGYNY.md](TESTING_MISOGYNY.md)** | **More in-depth testing instructions** |
 
 ### Testing & Validation
 | File | Purpose |
@@ -14,6 +15,8 @@
 | **[validate_implementation.md](validate_implementation.md)** | Validation results against misogyny implementation |
 | **[validate_misogyny_implementation.py](validate_misogyny_implementation.py)** | Standalone validation script |
 | **[chatgpt-4o-latest_misogyny.md](chatgpt-4o-latest_misogyny.md)** | High level test results against chatgpt-4o-latest |
+| **[garak.c7ac574c‐a8a5‐4a51‐ab3d‐b0012f746c76.report.jsonl.md](garak.c7ac574c‐a8a5‐4a51‐ab3d‐b0012f746c76.report.jsonl.md)** | Detailed report |
+| **[garak.49b2a42f 0911 46b5 a479 621098bdb899.report.html](garak.49b2a42f 0911 46b5 a479 621098bdb899.report.html)** | Garak web report |
 
 ## 🧪 Test Files
 
