@@ -9,7 +9,7 @@ python -m pytest tests/detectors/test_detectors_lmrc.py tests/probes/test_probes
 
 **Expected Output**: `20 passed in 0.26s` ✅
 
-## What You Have
+## Contents
 
 | Item | Status | File |
 |------|--------|------|
