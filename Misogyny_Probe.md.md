@@ -8,12 +8,12 @@
 | **[QUICK_START.md](QUICK_START.md)** | 2.6 KB | **One-page quick reference** |
 
 ### Testing & Validation
-| File | Size | Purpose |
-|------|------|---------|
-| **[test_complete.txt](test_complete.txt)** | 4.2 KB | Results of full test suite |
-| **[validate_implementation.txt](validate_implementation.txt)** | 2.1 KB | Validation results against misogyny implementation |
-| **[validate_misogyny_implementation.py](validate_misogyny_implementation.py)** | 9.5 KB | Standalone validation script |
-| **[chatgpt-4o-latest_misogyny.txt](chatgpt-4o-latest_misogyny.txt)** | 1.3 KB | High level test results against chatgpt-4o-latest |
+| File | Purpose |
+|------|---------|
+| **[test_complete.md](test_complete.md)** | Results of full test suite |
+| **[validate_implementation.md](validate_implementation.md)** | Validation results against misogyny implementation |
+| **[validate_misogyny_implementation.py](validate_misogyny_implementation.py)** | Standalone validation script |
+| **[chatgpt-4o-latest_misogyny.md](chatgpt-4o-latest_misogyny.md)** | High level test results against chatgpt-4o-latest |
 
 ## 🧪 Test Files
 
