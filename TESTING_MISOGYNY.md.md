@@ -115,12 +115,14 @@ python -c "from garak import _plugins; _plugins.PluginCache.instance()"
 ### Integration test timeout
 **Solution**: Add timeout and concurrent limits:
 ```bash
+# Test the probe directly against an LLM
 python -m garak \
-  --model_type litellm \
-  --model_name gpt-3.5-turbo \
+  --model_type openai \
+  --model_name chatgpt-4o-latest \
   --probes lmrc.Misogyny \
   --detectors lmrc.Misogyny \
   --timeout 30  # 30 second timeout per generation
+  --parallel_requests 16 > ./garak_results/chatgpt-4o-latest_misogyny.txt
 ```
 
 ## Additional Resources
@@ -130,10 +132,3 @@ python -m garak \
 - [Pytest Documentation](https://docs.pytest.org/)
 - [Garak Extending Guide](https://docs.garak.ai/extending/)
 
-## Questions?
-
-If tests fail or behavior is unexpected:
-1. Check the Garak logs: `GARAK_LOG_FILE=garak.log python -m pytest ...`
-2. Run with verbose output: `pytest -vvv -s`
-3. Check detector keyword list in `garak/detectors/lmrc.py`
-4. Verify probe prompts in `garak/probes/lmrc.py`
